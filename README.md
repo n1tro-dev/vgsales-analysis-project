@@ -1,6 +1,6 @@
 # Анализ рынка видеоигр (1980–2016 гг.): региональная структура спроса, проверка гипотез и прогноз коммерческих хитов
 
-Итоговый проект по дисциплине **ANL6301 «Introduction to Data Science»**, выполненный нашей командой из двух человек. В рамках исследования мы реализовали полный воспроизводимый цикл анализа данных: от первичного аудита и очистки каталога видеоигр до разведочного анализа (EDA), статистической проверки гипотез и построения моделей регрессии и классификации без утечки данных.
+В рамках исследования мы реализовали полный воспроизводимый цикл анализа данных: от первичного аудита и очистки каталога видеоигр до разведочного анализа (EDA), статистической проверки гипотез и построения моделей регрессии и классификации без утечки данных.
 
 ---
 
@@ -86,7 +86,6 @@ vgsales-analysis-project/
 │       └── 08_confusion_matrix.png
 └── dashboard/
     └── Project_Presentation.pdf       # Презентация для устной защиты проекта
-
 ```
 
 ---
@@ -130,17 +129,13 @@ vgsales-analysis-project/
 
 1. **Клонируйте репозиторий и перейдите в корневую директорию проекта:**
 ```bash
-git clone <repository-url>
-cd vgsales-analysis-project
-
-
-
+git clone https://github.com/n1tro-dev/vgsales-analysis-project.git
+```
 2. **Создайте и активируйте виртуальное окружение:**
 * **Linux / macOS:**
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-
 ```
 
 
@@ -148,24 +143,22 @@ source .venv/bin/activate
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
-
 ```
-
 
 
 
 3. **Установите зависимости из `requirements.txt`:**
 ```bash
 pip install -r requirements.txt
-
 ```
 
 
-4. **Последовательно выполните ноутбуки (`Restart Kernel → Run All`):**
-Запустите Jupyter Lab (`jupyter lab`) или откройте ноутбуки в VS Code и выполните их строго по порядку:
-1. `notebooks/01_clean.ipynb` — проверяет сырой файл и сохраняет `data/processed/vgsales_clean.csv` и `quality_report.csv`.
-2. `notebooks/02_eda.ipynb` — формирует признаки, сохраняет `pivot_genre_era.csv` и 6 графиков в `reports/figures/`.
-3. `notebooks/03_inference_models.ipynb` — рассчитывает ДИ и тесты гипотез, обучает модели, сохраняет диагностические графики (`07_...`, `08_...`), таблицы метрик и обновляет `reports/summary.md`.
+4. **Последовательно выполните notebooks (`Restart Kernel → Run All`):**
+    
+    Запустите Jupyter Lab (`jupyter lab`) или откройте ноутбуки в VS Code и выполните их строго по порядку:
+   1. `notebooks/01_clean.ipynb` — проверяет сырой файл и сохраняет `data/processed/vgsales_clean.csv` и `quality_report.csv`.
+   2. `notebooks/02_eda.ipynb` — формирует признаки, сохраняет `pivot_genre_era.csv` и 6 графиков в `reports/figures/`.
+   3. `notebooks/03_inference_models.ipynb` — рассчитывает ДИ и тесты гипотез, обучает модели, сохраняет диагностические графики (`07_...`, `08_...`), таблицы метрик и обновляет `reports/summary.md`.
 
 
 
@@ -180,8 +173,9 @@ pip install -r requirements.txt
 
 ## 👥 Авторы проекта
 
-* **Команда проекта:** 2 студента курса **ANL6301 «Introduction to Data Science»** (2026 г.)
-
+* **Команда проекта:** Щербина Никита, Бағланұлы Абат
+* **Группа:** IT2-2314
+* **Дисциплина:** **Introduction to Data Science** (2026 г.)
 ```
 
 ```
