@@ -87,6 +87,7 @@ vgsales-analysis-project/
 └── dashboard/
     └── Project_Presentation.pdf       # Презентация для устной защиты проекта
 
+```
 
 ---
 
@@ -132,7 +133,6 @@ vgsales-analysis-project/
 git clone <repository-url>
 cd vgsales-analysis-project
 
-```
 
 
 2. **Создайте и активируйте виртуальное окружение:**
