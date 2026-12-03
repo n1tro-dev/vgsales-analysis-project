@@ -1,0 +1,4 @@
+model,Accuracy,Precision,Recall,F1,ROC_AUC
+DummyClassifier (Baseline),0.8738,0.0,0.0,0.0,0.5
+LogisticRegression (C=5.0),0.7185,0.2651,0.6942,0.3836,0.7923
+RandomForest (max_depth=10),0.725,0.2712,0.699,0.3908,0.8025

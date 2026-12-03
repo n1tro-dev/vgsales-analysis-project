@@ -1,0 +1,11 @@
+metric,value,note
+rows_raw,16324.0,Исходное число строк в data/raw/vgsales.csv
+rows_clean,16321.0,"Число строк после дедупликации по (Name, Platform)"
+exact_duplicates_raw,0.0,Полные дубликаты строк в сыром файле
+key_duplicates_removed,3.0,"Удалено дубликатов по паре (Name, Platform)"
+publisher_missing_filled,36.0,Пропуски Publisher заполнены 'Unknown' с флагом
+sales_q1_musd,0.06,25-й перцентиль Global_Sales (млн копий)
+sales_median_musd,0.17,Медиана Global_Sales (млн копий)
+sales_q3_musd,0.48,75-й перцентиль Global_Sales (млн копий)
+sales_iqr_upper_fence,1.11,Верхняя граница Тьюки Q3 + 1.5*IQR
+sales_iqr_outliers_count,1826.0,Число игр-выбросов (оставлены в данных)
