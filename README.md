@@ -45,7 +45,7 @@
 | `Era` | `category` | Технологическая эпоха: *Retro (1980–1994)*, *3D Era (1995–2004)*, *HD/Motion (2005–2011)*, *Modern (2012–2016)* |
 | `Sales_Tier` | `category` | Сегмент тиража: `Niche (<0.1M)`, `Moderate (0.1–0.5M)`, `Success (0.5–1.0M)`, `Hit (>=1.0M)` |
 | `Is_Hit` | `int64` | Целевая переменная классификации: `1`, если `Global_Sales >= 1.0` млн, иначе `0` |
-| `Log_Global_Sales` | `float64` | Целевая переменная регрессии: $\ln(1 + \text{Global\_Sales})$ |
+| `Log_Global_Sales` | `float64` | Целевая переменная регрессии: `ln(1 + Global_Sales)` |
 
 ---
 
