@@ -85,7 +85,8 @@ vgsales-analysis-project/
 │       ├── 07_regression_diagnostics.png
 │       └── 08_confusion_matrix.png
 └── dashboard/
-    └── Project_Presentation.pdf       # Презентация для устной защиты проекта
+    ├── IT2-2314 Багланулы Абат и Щербина Никита.pptx  # Презентация для устной защиты проекта
+    └── vgsales_clean_csv.html                         # Интерактивный HTML-дашборд (VGAnalytics Pro)
 ```
 
 ---
